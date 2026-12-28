@@ -61,3 +61,70 @@ Created visualizations to analyze:
 
 ## Conclusion
 This project demonstrates practical data cleaning, data preprocessing, exploratory data analysis, and visualization skills using Python. The findings provide useful insights into hotel booking patterns and customer behavior.
+
+## Task 2: Predictive Modeling Using Machine Learning
+
+### Project Overview
+This task focuses on predicting hotel booking cancellations using Machine Learning classification algorithms. The objective is to identify whether a hotel booking will be cancelled based on booking-related features.
+
+### Dataset Information
+- Dataset: Cleaned Hotel Booking Demand
+- Total records: 87,223
+- Total columns: 33
+- Target variable: `is_canceled`
+- 0: Not Cancelled
+- 1: Cancelled
+
+### Data Preprocessing
+1. Selected the target variable `is_canceled`.
+2. Removed `reservation_status` and `reservation_status_date` to avoid data leakage.
+3. Converted categorical variables into numerical features using One-Hot Encoding.
+4. Prepared 247 input features.
+5. Split the dataset into 80% training and 20% testing data using stratified sampling.
+
+### Machine Learning Algorithms
+Three classification algorithms were implemented:
+
+1. Logistic Regression
+2. Decision Tree Classifier
+3. Random Forest Classifier
+
+### Model Evaluation Results
+
+| Model | Accuracy | ROC-AUC |
+|---|---:|---:|
+| Logistic Regression | 79.64% | 0.849 |
+| Decision Tree | 82.92% | 0.877 |
+| Random Forest | 77.76% | 0.893 |
+
+### Key Findings
+- Decision Tree achieved the highest accuracy of 82.92%.
+- Random Forest achieved the highest ROC-AUC of 0.893.
+- Random Forest achieved the highest cancellation recall of 87%.
+- Decision Tree provided the highest cancellation precision of 70%.
+
+### Evaluation Techniques
+- Accuracy
+- Precision
+- Recall
+- F1-score
+- Confusion Matrix
+- ROC Curve and AUC Score
+
+### Technologies Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-learn
+- Google Colab
+
+### Project Files
+- `Data_Cleaning_Visualization (1).ipynb` – Task 1 notebook
+- `Final Report Hotel Booking.pdf` – Task 1 report
+- `Thiranex task 2.ipynb` – Task 2 notebook
+- `Thiranex_Task_2_Predictive_Modeling_Report.pdf` – Task 2 report
+- `cleaned_hotel_bookings (1).csv` – Cleaned dataset
+
+### Conclusion
+The project demonstrates the application of Machine Learning techniques for hotel booking cancellation prediction. Decision Tree achieved the highest accuracy, whereas Random Forest achieved the highest ROC-AUC and cancellation recall. These models can help hotels understand booking cancellation patterns and support better business decisions.
